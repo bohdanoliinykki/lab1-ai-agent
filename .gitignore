@@ -1,0 +1,17 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+# Результати складання (ci.sh / ci.bat)
+/dist/
+/build/
+# Секрети та локальні файли
+.env
+.env.*
+*.pem
+*.key
+# IDE / OS
+.idea/
+.vscode/*
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
