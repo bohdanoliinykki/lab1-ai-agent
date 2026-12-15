@@ -1,9 +1,9 @@
 # Лабораторна робота № 1 — AI-агент для автоматизації розробки та CI/CD
 
-- **ПІП:** _Прізвище Ім'я По батькові_
-- **Група:** _XX-00_
+- **ПІП:** Олійник Богдан Романович
+- **Група:** _KI-401_
 - **Варіант:** 4 — Rust, Cargo, `cargo test`
-- **GitHub:** _https://github.com/<username>_
+- **GitHub:** _https://github.com/bohdanoliinykki 
 
 ## Опис
 Репозиторій містить AI-агента `build-engineer` (GitHub Copilot, VS Code), який за командою `/init`
