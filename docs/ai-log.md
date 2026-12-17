@@ -18,3 +18,13 @@
 - `cargo test` → `test BasicAddition ... ok`
 - `./dist/hello` → `Hello, World!`
 - Посилання на успішні запуски GitHub Actions (3 ОС): _додати після пушу_
+
+## Додаткові помилки: macOS-раннер у GitHub Actions
+
+| № | Проблема | Причина | Рішення |
+|---|---|---|---|
+| 9 | `build-and-test (macos-latest)` довго `queued`, потім `cancelled` | Черга macOS-раннерів; скасування після ручного `gh run cancel` + `rerun` | Перезапуск `gh run rerun --failed`, без ручного скасування |
+| 10 | `macos-14`: «The configuration 'macos-14-arm64-us-default' is not supported» | Образ `macos-14` більше не підтримується (немає в актуальній документації GitHub) | Заміна на `macos-15`, потім `macos-26` у ci.yml, check.sh, manifest, create-actions, skill github-actions (щоб агент не повернув стару мітку) |
+| 11 | Попередження «Node.js 20 is deprecated» | actions/checkout@v4 та upload-artifact@v4 запускаються на Node.js 24 | Не помилка, ігноровано |
+
+Локально на MacBook M2: `bash ci.sh` → `test BasicAddition ... ok`, `Hello, World!`.
