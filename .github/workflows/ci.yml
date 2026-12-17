@@ -19,7 +19,7 @@ jobs:
         os:
           - ubuntu-latest
           - windows-latest
-          - macos-15
+          - macos-26
 
     steps:
       - uses: actions/checkout@v4
