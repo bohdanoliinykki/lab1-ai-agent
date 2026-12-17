@@ -43,7 +43,7 @@ has tests/basic.rs "fn BasicAddition" && ok "test BasicAddition present" || bad 
 
 # 6. workflow
 W=.github/workflows/ci.yml
-for os in ubuntu-latest windows-latest macos-14; do
+for os in ubuntu-latest windows-latest macos-15; do
   has "$W" "$os" && ok "workflow has $os" || bad "workflow lacks $os"
 done
 has "$W" "ci.sh" && has "$W" "ci.bat" && ok "workflow calls ci.sh/ci.bat" || bad "workflow must call ci.sh and ci.bat"

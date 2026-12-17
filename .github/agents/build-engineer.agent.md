@@ -43,7 +43,7 @@ Commands: `git-init`, `create-project`, `create-build`, `create-actions`, `check
 - [ ] існують manifest, 3 skills, 6 commands;
 - [ ] `cargo build --release` створює `target/release/hello`, `ci.sh`/`ci.bat` копіюють його в `dist/`;
 - [ ] `cargo test` проходить, тест `BasicAddition` зелений;
-- [ ] `ci.yml` містить `ubuntu-latest`, `windows-latest`, `macos-14` в одній job із matrix;
+- [ ] `ci.yml` містить `ubuntu-latest`, `windows-latest`, `macos-15` в одній job із matrix;
 - [ ] `target/`, `dist/`, секрети не відстежуються Git;
 - [ ] `scripts/check.sh` завершується кодом 0;
 - [ ] повторний запуск `init` нічого не ламає і не дублює.
