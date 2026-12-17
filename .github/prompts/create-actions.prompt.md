@@ -8,7 +8,7 @@ agent: build-engineer
 - Існують `ci.sh` та `ci.bat`.
 
 ## Actions
-Застосуй skill [github-actions](../skills/github-actions/SKILL.md): `.github/workflows/ci.yml` з однією job і matrix `ubuntu-latest`, `windows-latest`, `macos-latest`. Workflow викликає лише `ci.sh` / `ci.bat` та завантажує `dist/` як artifact.
+Застосуй skill [github-actions](../skills/github-actions/SKILL.md): `.github/workflows/ci.yml` з однією job і matrix `ubuntu-latest`, `windows-latest`, `macos-14`. Workflow викликає лише `ci.sh` / `ci.bat` та завантажує `dist/` як artifact.
 
 ## Expected files
 `.github/workflows/ci.yml`.
